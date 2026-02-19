@@ -1,11 +1,11 @@
 AWS Node Health Checker
 
-A lightweight shell script designed to check the health status of AWS Infrastructure nodes (EC2 instances) and report key metrics. This tool helps DevOps teams monitor infrastructure health using the AWS CLI. 
+A lightweight shell script designed to check the health status of AWS Infrastructure nodes (EC2 instances, S3 buckets and Lambda) and report key metrics. This tool helps DevOps teams monitor infrastructure health using the AWS CLI. 
 
 🚀 Features
-Checks the status of EC2 instances.
+Checks the status of EC2 instances, S3 buckets and Lambda
 Reports instance health (Running, Stopped, etc.).
-Can be integrated into cron jobs for automated reporting. 
+Can be integrated into cron jobs for automated reporting in specific time of the day, or specific days of the week 
 
 📋 Prerequisites
 AWS CLI installed and configured.
